@@ -10,6 +10,7 @@
 
 Hands-on **Lead WooCommerce Architect & Technical Project Manager** with **10+ years of experience** engineering commercial WordPress plugins, high-scale eCommerce architectures, and multi-vendor SaaS platforms.
 
+- 💳 Earned the **[Stripe Professional Payment Developer certification](https://stripecertifications.credential.net/d8bab5c9-bcef-4afd-b2e2-86eb647c3ce5)** on December 4, 2026. [Read my certification write-up](https://wpbydinesh.com/stripe-professional-payment-certification-php-react/).
 - 🏆 **Ranked #1 Contributor Worldwide in WordPress Meta** on the official WordPress Meta Pledge Leaderboard & active **WordPress Core (v7.2)** contributor
 - 👥 Directed a **20+ member engineering and QA organization across 4 team leads** at **Webkul**, delivering commercial plugins deployed across **2,000+ global merchant stores**
 - 🛒 Core engineer on flagship **FunnelKit (XL Plugins / Wisetr)** conversion products powering **30,000+ active WooCommerce stores** and **30+ tokenized payment gateways**
