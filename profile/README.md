@@ -128,7 +128,7 @@ Custom WooCommerce administration utility for advanced order filtering, query cu
 I share practical architectural walkthroughs, plugin engineering lessons, and WordPress ecosystem insights on my blog and the Webkul engineering publication:
 
 - 📘 **[How to Bulk Edit WooCommerce COGS (Cost of Goods Sold) Safely](https://wpbydinesh.com/2026/10/11/bulk-edit-woocommerce-cogs/)** — Filtering, previewing, CSV/Excel imports, Action Scheduler batching, and rollback architecture
-- 🏆 **[Reaching the #1 Position on the WordPress Meta Team Leaderboard](https://wpbydinesh.com/)** — My open-source contribution journey across `wordpress.org` repositories
+- 🏆 **[Reaching the #1 Position on the WordPress Meta Team Leaderboard](https://wpbydinesh.com/ranked-1-independent-wordpress-meta-contributor/)** — My open-source contribution journey across `wordpress.org` repositories
 - ⚡ **[Quick Plugin Switcher](https://wpbydinesh.com/2026/10/26/quick-plugin-switcher/) & [Filter WC Orders](https://wpbydinesh.com/2026/10/26/filter-wc-orders/)** — Building developer utilities for faster WooCommerce workflows
 - 📖 **[Webkul Engineering Blog (Author Archive)](https://webkul.com/blog/author/dineshyadav-wp/)** — Published tutorials on WooCommerce development, Redis object caching, REST API integrations, payment gateways, and AI in WordPress
 
